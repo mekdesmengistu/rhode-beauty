@@ -197,3 +197,32 @@ footer {
     }
 
 }
+.social-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 45px;
+    flex-wrap: wrap;
+    margin: 45px auto;
+}
+
+.social-item {
+    width: 100px;
+    text-align: center;
+}
+
+.social-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    mix-blend-mode: multiply;
+}
+
+
+.social-item p {
+    font-size: 13px;
+    margin-top: 12px;
+    white-space: nowrap;
+}
